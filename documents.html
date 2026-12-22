@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="UTF-8"/>
+  <script src="include.js"></script>
+  <div contentHead="head.html"></div>
+  <script>includeHTML("contentHead");</script>
+
+  <body>
+    <div id="headerSite" contentHeader="header.html"></div>
+    <script>includeHTML("contentHeader");</script>
+
+    <div contentMenu="menu.html"></div>
+    <script>includeHTML("contentMenu");</script>
+
+    <div id="site_content" class="ml-3 max-auto mr-3">
+
+      <h2>Documents</h2>
+      <p>Documents liés aux activités et à la vie du GT GDMM.</p>
+
+      <div class="row">
+        <div class="col-sm-4">
+          <div class="panel-body">
+            <div class="list-group" id="list-docs-tab" role="tablist">
+              <a class="list-group-item list-group-item-action active" id="list-doc-02" data-toggle="list" href="#02_doc" role="tab" aria-controls="02_doc">8 octobre 2026, Diaporama du GT GDMM</a>
+              <a class="list-group-item list-group-item-action" id="list-doc-01" data-toggle="list" href="#01_doc" role="tab" aria-controls="01_doc">2026, Panorama des 20 ans du GdR IFM</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-8">
+          <div class="tab-content">
+            <div class="tab-pane fade show active p-3" id="02_doc" role="tabpanel" aria-labelledby="list-doc-02">
+              <h5>Journée du GT GDMM : Bilan de l'année écoulée et prospectives</h5>
+              <ul>
+                <li>Date : 8 octobre 2026</li>
+                <li>Lieu : CIRM, Marseille</li>
+                <li>Auteurs : Jean Cousty et Phuc Ngo</li>
+                <li>Document : <a href="docs/diaporama-gt-gdmm-2026.pdf" target="_blank" rel="noopener">Diaporama du GT GDMM 2026 (PDF)</a></li>
+              </ul>
+            </div>
+            <div class="tab-pane fade p-3" id="01_doc" role="tabpanel" aria-labelledby="list-doc-01">
+              <h5>Les 20 ans du GdR IFM vus par le GT GDMM (2005–2025)</h5>
+              <ul>
+                <li>Titre : <em>Twenty Years of GdR IFM, seen from GT Discrete Geometry and Mathematical Morphology</em></li>
+                <li>Auteurs : Jean Cousty, Yan Gerard, Jacques-Olivier Lachaud, Phuc Ngo, Nicolas Passat et Isabelle Sivignon</li>
+                <li>Document : <a href="docs/panorama-20ans-gdr-ifm-gdmm.pdf" target="_blank" rel="noopener">Panorama 20 ans du GdR IFM (PDF)</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="footerSite"></div>
+      <script src="footer.js"></script>
+      <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+      <script src="dist/js/bootstrap.min.js"></script>
+    </div>
+  </body>
+</html>
